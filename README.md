@@ -1,16 +1,31 @@
-## Hi there 👋
+Hey, I'm Jarred 👋
 
-<!--
-**Jazzybytes/Jazzybytes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring IT Professional | Lifelong Learner
 
-Here are some ideas to get you started:
+I'm currently developing my IT skills and exploring different areas of technology while working towards a career in the IT industry.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Currently
+
+📚 Learning IT and developing technical skills.
+
+💻 Exploring programming and technology.
+
+🔧 Working on practical projects and improving my knowledge.
+
+🎯 Looking to gain experience and start a career in IT.
+
+🔍 Interests
+
+Information Technology
+
+Networking
+
+Cybersecurity
+
+Software & Development
+
+Computer Hardware
+
+📫 Connect
+
+Feel free to explore my repositories and follow along with my learning journey!
